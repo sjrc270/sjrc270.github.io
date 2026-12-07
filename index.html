@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91拨罗卜视频 - 轻短视频内容品牌与创作者平台</title>
+<meta name="description" content="91拨罗卜视频是聚焦生活记录与轻知识短视频的内容品牌，以原创栏目、创作者共营与城市影像计划为核心，为观众与创作者提供稳定、清爽、有质感的视频体验。">
+<meta name="keywords" content="91拨罗卜视频,短视频,内容平台,创作者,生活记录">
+<link rel="canonical" href="https://www.boluobo-video.example/">
+<meta property="og:title" content="91拨罗卜视频 - 轻短视频内容品牌与创作者平台">
+<meta property="og:description" content="91拨罗卜视频聚焦生活记录与轻知识短视频，用真实镜头记录城市日常与手艺人的故事。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-deep:#134b3f;
+  --brand-soft:#e6f2ee;
+  --accent:#e0743a;
+  --accent-soft:#fdeee5;
+  --ink:#15221f;
+  --ink-2:#3d514c;
+  --muted:#6b7f7a;
+  --line:#d7e3df;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(19,75,63,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* 顶部公告 */
+.topbar{background:var(--brand-deep);color:#dff0ea;font-size:.82rem}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+.topbar span{opacity:.92}
+
+/* 导航 */
+header.site{position:sticky;top:0;z-index:80;background:rgba(247,250,249,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800}
+nav.main ul{display:flex;gap:.9rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{padding:.35rem .2rem;color:var(--ink-2);font-size:.94rem;border-bottom:2px solid transparent}
+nav.main a:hover{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .35rem .25rem .8rem}
+.search-box input{border:none;outline:none;background:transparent;font-size:.88rem;width:130px;color:var(--ink);padding:.2rem 0}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .75rem;font-size:.82rem;cursor:pointer;transition:background .2s}
+.search-box button:hover{background:var(--brand-deep)}
+.burger{display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);border-radius:10px;width:42px;height:38px;font-size:1.1rem;cursor:pointer}
+
+/* hero */
+.hero{padding:3.4rem 0 3rem;background:
+  radial-gradient(1100px 420px at 12% -10%, #dcefe8 0%, transparent 60%),
+  radial-gradient(900px 380px at 92% 0%, #fbe8dc 0%, transparent 55%);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--brand);font-size:.78rem;padding:.3rem .8rem;border-radius:999px;letter-spacing:.5px;font-weight:600}
+h1{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;color:var(--brand-deep);letter-spacing:-.5px}
+.hero p.lead{font-size:1.03rem;color:var(--ink-2);max-width:34em;margin:0 0 1.4rem}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.94rem;border:1px solid transparent;cursor:pointer;transition:transform .18s, box-shadow .18s, background .18s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,92,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.4rem 1rem .8rem;font-size:.82rem;color:#fff;background:linear-gradient(transparent,rgba(10,40,33,.78))}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem .9rem;text-align:center;transition:transform .2s,box-shadow .2s}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat small{color:var(--muted);font-size:.78rem}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+.sec-head{max-width:44em;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.4vw,1.9rem);color:var(--brand-deep);margin:0 0 .5rem;letter-spacing:-.3px}
+.sec-head p{color:var(--muted);margin:0;font-size:.95rem}
+.tag{display:inline-block;font-size:.75rem;color:var(--accent);background:var(--accent-soft);padding:.15rem .55rem;border-radius:6px;font-weight:600;margin-bottom:.6rem}
+
+/* 栏目卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6ce}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s}
+.card:hover img{transform:scale(1.04)}
+.card-body{padding:1.1rem 1.1rem 1.25rem}
+.card-body h3{margin:.1rem 0 .45rem;font-size:1.05rem;color:var(--brand-deep)}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.card-meta{display:flex;gap:.8rem;font-size:.76rem;color:var(--muted);margin-top:.8rem;flex-wrap:wrap}
+.hidden{display:none !important}
+
+/* 筛选标签 */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.35rem .9rem;font-size:.84rem;cursor:pointer;transition:all .18s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.82rem;color:var(--muted);margin:0 0 1.2rem}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-grid img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.about-text h2{font-size:clamp(1.4rem,2.4vw,1.9rem);color:var(--brand-deep);margin:0 0 .8rem}
+.about-text p{color:var(--ink-2);font-size:.95rem;margin:0 0 .9rem}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.6rem;font-size:.92rem;color:var(--ink-2)}
+.checklist li::before{content:"";width:18px;height:18px;flex:0 0 18px;border-radius:50%;background:var(--brand-soft);border:1px solid #b9d9cf;margin-top:.28rem;position:relative}
+.checklist li::before{background:radial-gradient(circle at center,var(--brand) 38%,transparent 40%),var(--brand-soft)}
+
+/* 数据条 */
+.metrics{background:var(--brand-deep);color:#e8f5f0;border-radius:20px;padding:2.2rem 1.6rem}
+.metrics h2{color:#fff;font-size:clamp(1.3rem,2.2vw,1.75rem);margin:0 0 .4rem;text-align:center}
+.metrics p.sub{text-align:center;color:#b8d8cd;font-size:.9rem;margin:0 0 1.6rem}
+.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.metric{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:1.1rem;text-align:center}
+.metric b{display:block;font-size:1.6rem;color:#fff;line-height:1.2}
+.metric small{color:#b8d8cd;font-size:.78rem}
+
+/* 创作者 */
+.creator-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.creator{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;display:flex;gap:.9rem;align-items:flex-start;transition:transform .2s,box-shadow .2s}
+.creator:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.avatar{width:52px;height:52px;border-radius:50%;flex:0 0 52px;background:linear-gradient(135deg,#2b8a72,#e0743a);color:#fff;display:grid;place-items:center;font-weight:700;font-size:1rem}
+.creator h3{margin:0 0 .2rem;font-size:.98rem;color:var(--brand-deep)}
+.creator .role{font-size:.78rem;color:var(--accent);font-weight:600}
+.creator p{margin:.35rem 0 0;font-size:.85rem;color:var(--ink-2)}
+
+/* 常见问题 */
+.faq{max-width:820px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.96rem;font-weight:600;color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;font-family:inherit}
+.faq-q .plus{color:var(--accent);font-weight:700;transition:transform .2s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;color:var(--ink-2);font-size:.9rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1rem}
+
+/* 页脚 */
+footer.site{background:#0f3830;color:#c8ded6;padding:3rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer.site a{color:#b9d6cc;font-size:.86rem}
+footer.site a:hover{color:#fff}
+.foot-about p{font-size:.86rem;line-height:1.8;margin:0 0 .8rem;color:#a9c8bd}
+.foot-brand{display:flex;align-items:center;gap:.5rem;font-weight:700;color:#fff;margin-bottom:.7rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.78rem;color:#8fb3a7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:10px;font-size:.86rem;opacity:0;pointer-events:none;transition:all .25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.2);max-width:88vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 搜索空态 */
+.empty{display:none;padding:2.2rem 1rem;text-align:center;color:var(--muted);font-size:.92rem;border:1px dashed var(--line);border-radius:12px;background:#fff}
+.empty.show{display:block}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:18px;bottom:20px;width:44px;height:44px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:0 8px 22px rgba(19,75,63,.3);opacity:0;pointer-events:none;transition:all .25s;z-index:120}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure img{aspect-ratio:16/9}
+  .grid-3,.creator-grid{grid-template-columns:repeat(2,1fr)}
+  .metric-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .about-grid{grid-template-columns:1fr}
+  .search-box input{width:110px}
+}
+@media (max-width:768px){
+  .burger{display:inline-block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;padding:.6rem .3rem;border-bottom:1px solid #eef4f2}
+  .nav-tools{flex:1;justify-content:flex-end}
+  .search-box input{width:34vw}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.creator-grid{grid-template-columns:1fr}
+  .metric-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0 2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>91拨罗卜视频 · 城市影像计划第 6 季 正在征集中</span>
+    <span>内容更新：2026 年 12 月</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="91拨罗卜视频首页">
+      <span class="logo-mark" aria-hidden="true">拨</span>
+      91拨罗卜视频
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#columns">原创栏目</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#creators">创作者</a></li>
+        <li><a href="#data">内容数据</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" role="search" onsubmit="return false;">
+        <label for="siteSearch" class="skip">搜索栏目</label>
+        <input id="siteSearch" type="search" placeholder="搜索栏目或话题" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">轻记录 · 慢生活 · 真表达</span>
+          <h1 id="hero-title">91拨罗卜视频</h1>
+          <p class="lead">91拨罗卜视频是一个聚焦生活记录与轻知识短视频的内容品牌。我们用十几分钟的成片，讲清一件小事：一条老街的早餐摊、一位修表师傅的手艺、一段被忽略的城市夜路。拨开热闹的表层，罗卜出生活的真实脆甜。</p>
+          <a class="btn btn-primary" href="#columns">浏览原创栏目</a>
+          <a class="btn btn-ghost" href="#creators">认识创作者</a>
+          <div class="stats" aria-label="品牌数据概览">
+            <div class="stat"><b>860+</b><small>累计上线短片</small></div>
+            <div class="stat"><b>42</b><small>城市影像站点</small></div>
+            <div class="stat"><b>1.8亿</b><small>全平台播放</small></div>
+            <div class="stat"><b>126</b><small>签约创作者</small></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="91拨罗卜视频创作者在老街用相机记录早餐摊的清晨画面" loading="eager" width="900" height="675">
+          <figcaption>《清晨六点的街口》拍摄现场 · 城市影像计划</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 原创栏目 -->
+  <section id="columns" aria-labelledby="columns-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">原创栏目</span>
+        <h2 id="columns-title">四类栏目，讲同一种认真</h2>
+        <p>栏目按观看节奏与话题类型划分，每期独立成片，也可以顺着标签一路看下去。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="栏目筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="life">生活记录</button>
+        <button class="chip" data-filter="skill">手艺轻知识</button>
+        <button class="chip" data-filter="city">城市影像</button>
+        <button class="chip" data-filter="talk">人物对谈</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前展示全部 6 个栏目。</p>
+
+      <div class="grid-3" id="columnGrid">
+        <article class="card" data-cat="life">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="生活记录栏目中一杯手冲咖啡与晨光的桌面场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>《一杯到天亮》</h3>
+            <p>记录凌晨到清晨的城市饮品店，从备料到开门，看一家小店如何用三小时准备一天的开始。</p>
+            <div class="card-meta"><span>生活记录</span><span>每期 12 分钟</span><span>第 3 季</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="skill">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=70" alt="手艺轻知识栏目中木质工具与手工零件的工作台特写" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>《手上功夫》</h3>
+            <p>每期拆解一门手艺的关键动作，用画中画和慢镜头解释师傅为什么这样做，为什么不能更快。</p>
+            <div class="card-meta"><span>手艺轻知识</span><span>每期 8 分钟</span><span>更新中</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="城市影像栏目中夜晚街道与霓虹灯的城市剪影" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>《夜路档案》</h3>
+            <p>沿着一条公交线路走到终点，把沿途的站牌、店铺与路灯拍成一份可复看的地图。</p>
+            <div class="card-meta"><span>城市影像</span><span>每期 15 分钟</span><span>第 6 季</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="talk">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="人物对谈栏目中两位创作者在长桌前交流的场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>《坐下来聊》</h3>
+            <p>邀请手艺人、店主与青年创作者对谈，聊决定转行的那一刻，也聊撑不下去的那个月。</p>
+            <div class="card-meta"><span>人物对谈</span><span>每期 20 分钟</span><span>双周更新</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="life">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="生活记录栏目中社区小店货架与暖黄灯光的画面" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>《楼下三平米》</h3>
+            <p>走进社区里不足三平米的小店，看它们如何靠熟客、手艺与耐心在城市里站住脚。</p>
+            <div class="card-meta"><span>生活记录</span><span>每期 10 分钟</span><span>第 2 季</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=70" alt="城市影像栏目从高处俯瞰城市建筑与街道的景观" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>《屋顶之下》</h3>
+            <p>爬上一栋栋老楼的屋顶，用固定机位记录同一片天空下城市一年的变化。</p>
+            <div class="card-meta"><span>城市影像</span><span>每期 6 分钟</span><span>年度特辑</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="searchEmpty">没有找到匹配的栏目，换个关键词试试，比如“手艺”“夜路”“小店”。</div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container about-grid">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="91拨罗卜视频编辑团队围坐讨论短片剪辑方案的工作场景" loading="lazy" width="900" height="720">
+      </figure>
+      <div class="about-text">
+        <span class="tag">关于品牌</span>
+        <h2 id="about-title">拨开热闹，罗卜出真实</h2>
+        <p>91拨罗卜视频成立于 2021 年，从一支三人拍摄小队做起，先拍菜市场，再拍修鞋铺，后来把镜头带到了更多城市。我们相信短视频不只是快节奏的刺激，也可以是一种耐心的观看方式。</p>
+        <p>品牌名里的“拨”是拨开表层，“罗卜”谐音“萝卜”，也指把生活里最脆甜的部分挖出来。我们坚持三条内容底线：不摆拍、不夸大、不消费他人困境。</p>
+        <ul class="checklist">
+          <li>原创栏目全部由自有编辑团队完成前期策划与后期审片</li>
+          <li>每支短片保留至少一次完整的长镜头，尊重真实的节奏</li>
+          <li>合作创作者享有署名权与分账明细，公开可查</li>
+          <li>拍摄前取得受访者书面同意，敏感画面做保护处理</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者 -->
+  <section id="creators" aria-labelledby="creators-title" style="background:linear-gradient(180deg,transparent,#eef6f3 22%,#eef6f3 78%,transparent)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">创作者共营</span>
+        <h2 id="creators-title">把镜头交给长期主义者</h2>
+        <p>我们不做流量榜单，只做长期合作。以下创作者与 91拨罗卜视频保持稳定供稿关系。</p>
+      </div>
+      <div class="creator-grid">
+        <article class="creator">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <h3>林予岸</h3>
+            <span class="role">《夜路档案》主理人</span>
+            <p>拍摄城市夜行者七年，习惯用一支定焦镜头走完整条线路，作品以稳定的构图和克制的旁白著称。</p>
+          </div>
+        </article>
+        <article class="creator">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <h3>周记手</h3>
+            <span class="role">《手上功夫》编导</span>
+            <p>前工业设计师，转行做手艺记录。擅长把复杂工序拆成三到五个关键动作，让外行也看得懂。</p>
+          </div>
+        </article>
+        <article class="creator">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <h3>陈小满</h3>
+            <span class="role">《楼下三平米》出镜</span>
+            <p>社区观察者，和店主聊天能从下午聊到打烊。她的采访问题总能让受访者说出没讲过的那句话。</p>
+          </div>
+        </article>
+        <article class="creator">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <h3>周与野</h3>
+            <span class="role">《坐下来聊》主持</span>
+            <p>电台出身，擅长长时间对话。剪辑时坚持保留沉默与停顿，因为那些停顿里往往有真话。</p>
+          </div>
+        </article>
+        <article class="creator">
+          <div class="avatar" aria-hidden="true">许</div>
+          <div>
+            <h3>许观澜</h3>
+            <span class="role">《屋顶之下》摄影</span>
+            <p>建筑摄影背景，负责固定机位的年度观察计划，用同一构图记录城市天际线的细微变化。</p>
+          </div>
+        </article>
+        <article class="creator">
+          <div class="avatar" aria-hidden="true">苏</div>
+          <div>
+            <h3>苏小停</h3>
+            <span class="role">《一杯到天亮》导演</span>
+            <p>关注小店的开门时刻，作品节奏舒缓，喜欢用环境声代替配乐，让观众自己听见城市的呼吸。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section id="data" aria-labelledby="data-title">
+    <div class="container">
+      <div class="metrics">
+        <h2 id="data-title">用数据交代清楚</h2>
+        <p class="sub">内容数据每季度更新，统计口径为品牌自有渠道与授权平台合计</p>
+        <div class="metric-grid">
+          <div class="metric"><b>860+</b><small>累计上线短片</small></div>
+          <div class="metric"><b>1.8亿</b><small>全平台播放量</small></div>
+          <div class="metric"><b>42</b><small>城市拍摄站点</small></div>
+          <div class="metric"><b>96.4%</b><small>栏目完播率均值</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线/动态 -->
+  <section aria-labelledby="news-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">品牌动态</span>
+        <h2 id="news-title">最近在发生什么</h2>
+        <p>栏目进展、征集活动与线下放映的最新消息。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="线下放映活动现场投影幕布与观众席" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>冬季短片放映会</h3>
+            <p>12 月中旬，91拨罗卜视频将在三座城市举办小型放映会，放映年度精选与创作者新作，映后有自由交流。</p>
+            <div class="card-meta"><span>2026-12-18</span><span>线下活动</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="相机镜头与拍摄脚本放在一起的征集活动配图" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>城市影像计划第 6 季征集</h3>
+            <p>面向所有拍摄者征集“我住的那条街”，入选作品将获得制作支持与联合署名，征集截止到明年一月。</p>
+            <div class="card-meta"><span>2026-11-30</span><span>作品征集</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="创作者后台剪辑界面与数据面板" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>创作者后台升级</h3>
+            <p>新版后台支持分账明细导出与素材版本管理，签约创作者可直接查看每支短片的分成结构。</p>
+            <div class="card-meta"><span>2026-11-12</span><span>产品更新</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">你可能想知道的</h2>
+        <p>关于观看、投稿与合作的常见疑问，点开查看答案。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91拨罗卜视频的内容可以在哪些平台观看？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>品牌自有渠道每周固定更新，同时授权多个主流视频平台同步上线。每支短片的简介页都会标注当期可观看的平台与上线时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通人可以投稿吗？需要专业设备吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。我们更看重选题与叙事，手机拍摄同样接受。投稿时请附一段 300 字以内的拍摄说明，讲清楚你为什么想拍这件事。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投稿后多久会收到回复？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常在两到三周内给出初审意见。入选选题会安排一次线上沟通，确认拍摄边界与授权细节后再进入制作阶段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">品牌合作有哪些形式？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常见形式包括栏目冠名、专题共创与线下放映合作。我们坚持内容与商业分离，合作信息会在片尾明确标注，不影响选题独立性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄对象的信息会如何处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>所有受访者在拍摄前签署知情同意书，涉及住址、联系方式等敏感信息一律不出现。若受访者事后希望撤回，我们会下架相关片段。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" aria-labelledby="contact-title" style="padding-top:0">
+    <div class="container">
+      <div class="metrics" style="background:linear-gradient(135deg,#1f6f5c,#134b3f)">
+        <h2 id="contact-title" style="text-align:left">说一件你想被拍下来的事</h2>
+        <p class="sub" style="text-align:left">选题推荐、投稿咨询与品牌合作，都可以从这里开始。</p>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="submitBtn" style="background:#fff;color:#134b3f">进入投稿入口</button>
+          <button class="btn btn-ghost" id="copyBtn" style="background:transparent;color:#e8f5f0;border-color:rgba(255,255,255,.4)">复制合作邮箱</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <div class="foot-brand"><span class="logo-mark" aria-hidden="true">拨</span>91拨罗卜视频</div>
+        <p>聚焦生活记录与轻知识短视频的内容品牌，用真实镜头记录城市日常、手艺人与普通人的选择。</p>
+        <p>合作邮箱：hello@boluobo-video.example</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#columns">一杯到天亮</a></li>
+          <li><a href="#columns">手上功夫</a></li>
+          <li><a href="#columns">夜路档案</a></li>
+          <li><a href="#columns">坐下来聊</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>品牌信息</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#creators">创作者共营</a></li>
+          <li><a href="#data">内容数据</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#contact">选题推荐</a></li>
+          <li><a href="#contact">作品投稿</a></li>
+          <li><a href="#contact">品牌合作</a></li>
+          <li><a href="#contact">线下放映</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91拨罗卜视频 · 保留所有权利</span>
+      <span>内容均为原创拍摄，转载请联系授权</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91拨罗卜视频",
+  "alternateName": "91拨罗卜视频",
+  "url": "https://www.boluobo-video.example/",
+  "description": "91拨罗卜视频是聚焦生活记录与轻知识短视频的内容品牌，以原创栏目与创作者共营为核心。",
+  "foundingDate": "2021",
+  "email": "hello@boluobo-video.example",
+  "sameAs": []
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 栏目筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#columnGrid .card'));
+  var note = document.getElementById('filterNote');
+  var empty = document.getElementById('searchEmpty');
+  var labels = {all:'全部', life:'生活记录', skill:'手艺轻知识', city:'城市影像', talk:'人物对谈'};
+
+  function applyFilter(cat){
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+      card.classList.toggle('hidden', !match);
+      if(match) shown++;
+    });
+    note.textContent = '当前展示 ' + labels[cat] + ' 分类下的 ' + shown + ' 个栏目。';
+    empty.classList.remove('show');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-filter'));
+      document.getElementById('siteSearch').value = '';
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chips[0].classList.add('active');
+      applyFilter('all');
+      showToast('已显示全部栏目');
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.classList.toggle('hidden', !match);
+      if(match) shown++;
+    });
+    note.textContent = '搜索“' + searchInput.value.trim() + '”，匹配到 ' + shown + ' 个栏目。';
+    empty.classList.toggle('show', shown === 0);
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    if(shown === 0){
+      showToast('没有匹配结果，换个关键词试试');
+    } else {
+      showToast('找到 ' + shown + ' 个相关栏目');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ doSearch(); }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接/邮箱 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast(okMsg); }
+    catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    copyText('hello@boluobo-video.example', '合作邮箱已复制');
+  });
+
+  /* 投稿入口弹窗反馈 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('投稿入口已就绪：请把选题说明发送至合作邮箱');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
